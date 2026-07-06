@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">CalculatorJLJ</string>
+    <string name="register_title">Créer un compte</string>
+    <string name="register_nom">Nom</string>
+    <string name="register_prenom">Prénom</string>
+    <string name="register_email">Email</string>
+    <string name="register_password">Mot de passe</string>
+    <string name="register_button">Créer le compte</string>
+
+</resources>

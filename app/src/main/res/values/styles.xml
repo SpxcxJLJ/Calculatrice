@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources><style name="SciBtn">
+    <item name="android:layout_width">0dp</item>
+    <item name="android:layout_height">0dp</item>
+    <item name="android:layout_rowWeight">1</item>
+    <item name="android:layout_columnWeight">1</item>
+    <item name="android:backgroundTint">#2D3561</item>
+    <item name="android:textColor">#A0A8D0</item>
+    <item name="android:textSize">18sp</item>
+</style>
+
+    <style name="NumBtn">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">0dp</item>
+        <item name="android:layout_rowWeight">1</item>
+        <item name="android:layout_columnWeight">1</item>
+        <item name="android:backgroundTint">#232545</item>
+        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:textSize">22sp</item>
+    </style>
+
+    <style name="OpBtn">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">0dp</item>
+        <item name="android:layout_rowWeight">1</item>
+        <item name="android:layout_columnWeight">1</item>
+        <item name="android:backgroundTint">#7C5CBF</item>
+        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:textSize">22sp</item>
+    </style>
+
+    <style name="CalcButton" parent="Widget.MaterialComponents.Button">
+        <item name="android:minHeight">@dimen/calc_button_min_height</item>
+        <item name="android:minWidth">@dimen/calc_button_min_width</item>
+        <item name="android:textSize">@dimen/calc_button_text</item>
+        <item name="android:paddingLeft">8dp</item>
+        <item name="android:paddingRight">8dp</item>
+        <item name="android:insetLeft">0dp</item>
+        <item name="android:insetRight">0dp</item>
+        <item name="android:stateListAnimator">@null</item>
+    </style>
+
+    <style name="EqualBtn" parent="CalcButton">
+        <item name="android:backgroundTint">#9B6DFF</item>
+        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:textSize">26sp</item>
+    </style>
+</resources>

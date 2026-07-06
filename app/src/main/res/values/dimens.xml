@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="calc_input_text">18sp</dimen>
+    <dimen name="calc_result_text">48sp</dimen>
+    <dimen name="calc_button_text">20sp</dimen>
+
+    <dimen name="calc_button_min_height">56dp</dimen>
+    <dimen name="calc_button_min_width">56dp</dimen>
+
+    <dimen name="calc_grid_margin">5dp</dimen>
+    <dimen name="calc_display_padding">20dp</dimen>
+
+    <dimen name="calc_result_margin_top">6dp</dimen>
+</resources>
